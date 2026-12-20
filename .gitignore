@@ -1,0 +1,45 @@
+# Входные данные и результаты
+*.csv
+neon_new.json
+data/
+
+# Кэш Python и временные файлы моделей
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+catboost_info/
+
+# Виртуальные окружения и локальные зависимости
+.venv/
+venv/
+env/
+.deps/
+
+# Секреты, ключи и локальные настройки
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+
+# Логи, дампы, черновики и переписки
+audit/
+cache/
+dumps/
+logs/
+scratch/
+*.log
+*.out
+*.err
+*.dump
+*.tmp
+
+# Системные и редакторские файлы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
